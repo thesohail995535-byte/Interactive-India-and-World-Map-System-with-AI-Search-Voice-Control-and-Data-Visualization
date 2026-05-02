@@ -1,0 +1,42 @@
+const data = {
+
+"andhra pradesh": {type:"State", capital:"Amaravati", population:"5 Cr", area:"162,968 km²"},
+"arunachal pradesh": {type:"State", capital:"Itanagar", population:"15 Lakh", area:"83,743 km²"},
+"assam": {type:"State", capital:"Dispur", population:"3.5 Cr", area:"78,438 km²"},
+"bihar": {type:"State", capital:"Patna", population:"13 Cr", area:"94,163 km²"},
+"chhattisgarh": {type:"State", capital:"Raipur", population:"3 Cr", area:"135,192 km²"},
+"goa": {type:"State", capital:"Panaji", population:"15 Lakh", area:"3,702 km²"},
+"gujarat": {type:"State", capital:"Gandhinagar", population:"7 Cr", area:"196,244 km²"},
+"haryana": {type:"State", capital:"Chandigarh", population:"3 Cr", area:"44,212 km²"},
+"himachal pradesh": {type:"State", capital:"Shimla", population:"70 Lakh", area:"55,673 km²"},
+"jharkhand": {type:"State", capital:"Ranchi", population:"4 Cr", area:"79,714 km²"},
+"karnataka": {type:"State", capital:"Bengaluru", population:"6.5 Cr", area:"191,791 km²"},
+"kerala": {type:"State", capital:"Thiruvananthapuram", population:"3.5 Cr", area:"38,863 km²"},
+"madhya pradesh": {type:"State", capital:"Bhopal", population:"8 Cr", area:"308,245 km²"},
+"maharashtra": {type:"State", capital:"Mumbai", population:"12 Cr", area:"307,713 km²"},
+"manipur": {type:"State", capital:"Imphal", population:"30 Lakh", area:"22,327 km²"},
+"meghalaya": {type:"State", capital:"Shillong", population:"30 Lakh", area:"22,429 km²"},
+"mizoram": {type:"State", capital:"Aizawl", population:"12 Lakh", area:"21,081 km²"},
+"nagaland": {type:"State", capital:"Kohima", population:"20 Lakh", area:"16,579 km²"},
+"odisha": {type:"State", capital:"Bhubaneswar", population:"4.5 Cr", area:"155,707 km²"},
+"punjab": {type:"State", capital:"Chandigarh", population:"3 Cr", area:"50,362 km²"},
+"rajasthan": {type:"State", capital:"Jaipur", population:"8 Cr", area:"342,239 km²"},
+"sikkim": {type:"State", capital:"Gangtok", population:"7 Lakh", area:"7,096 km²"},
+"tamil nadu": {type:"State", capital:"Chennai", population:"7 Cr", area:"130,058 km²"},
+"telangana": {type:"State", capital:"Hyderabad", population:"4 Cr", area:"112,077 km²"},
+"tripura": {type:"State", capital:"Agartala", population:"40 Lakh", area:"10,486 km²"},
+"uttar pradesh": {type:"State", capital:"Lucknow", population:"24 Cr", area:"243,286 km²"},
+"uttarakhand": {type:"State", capital:"Dehradun", population:"1 Cr", area:"53,483 km²"},
+"west bengal": {type:"State", capital:"Kolkata", population:"10 Cr", area:"88,752 km²"},
+
+// UT
+"delhi": {type:"Union Territory", capital:"New Delhi", population:"2 Cr", area:"1,484 km²"},
+"chandigarh": {type:"Union Territory", capital:"Chandigarh", population:"12 Lakh", area:"114 km²"},
+"jammu kashmir": {type:"Union Territory", capital:"Srinagar/Jammu", population:"1.3 Cr", area:"42,241 km²"},
+"ladakh": {type:"Union Territory", capital:"Leh", population:"3 Lakh", area:"59,146 km²"},
+"puducherry": {type:"Union Territory", capital:"Puducherry", population:"15 Lakh", area:"490 km²"},
+"lakshadweep": {type:"Union Territory", capital:"Kavaratti", population:"70K", area:"32 km²"},
+"andaman nicobar": {type:"Union Territory", capital:"Port Blair", population:"4 Lakh", area:"8,249 km²"},
+"dadra nagar haveli": {type:"Union Territory", capital:"Daman", population:"6 Lakh", area:"603 km²"}
+
+};

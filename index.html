@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>“Interactive India and World Map System with AI Search, Voice Control and Data Visualization” 🚀</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Interactive India and World Map System with AI Search, Voice Control and Data Visualization</h1>
+
+<div class="top-bar">
+  <input type="text" id="search" placeholder="Search:Country/State/UTs">
+  <button onclick="startVoice()">🎤</button>
+</div>
+
+<div id="suggestions"></div>
+<div id="history"></div>
+
+<div>
+  <button onclick="loadIndia()">🇮🇳 India</button>
+  <button onclick="loadWorld()">🌎 World</button>
+</div>
+
+<div id="map-container">
+  <object id="map" type="image/svg+xml"></object>
+</div>
+
+<div class="output-section">
+  <div id="info-box">Click on region</div>
+  <canvas id="chart"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #eef;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px;
+}
+
+#suggestions, #history {
+  width: 300px;
+  margin: auto;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+#suggestions div, #history div {
+  padding: 8px;
+  cursor: pointer;
+}
+
+#suggestions div:hover {
+  background: #eee;
+}
+
+#map-container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+}
+
+path {
+  fill: #ccc;
+  stroke: #333;
+  cursor: pointer;
+}
+
+.active {
+  fill: red !important;
+}
+
+.output-section {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+}
+
+#info-box {
+  width: 300px;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  text-align: left;
+}
+
+canvas {
+  width: 300px !important;
+  height: 250px !important;
+}

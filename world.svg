@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500">
+
+<style>
+path { fill:#ccc; stroke:#333; }
+</style>
+
+<path id="usa" d="M100,150 L300,150 L300,250 L100,250 Z"/>
+<path id="india" d="M500,200 L600,200 L600,350 L500,350 Z"/>
+<path id="china" d="M650,150 L800,150 L800,300 L650,300 Z"/>
+<path id="australia" d="M750,350 L900,350 L900,450 L750,450 Z"/>
+<path id="brazil" d="M300,300 L400,300 L400,400 L300,400 Z"/>
+
+</svg>
